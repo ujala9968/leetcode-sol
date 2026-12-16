@@ -281,6 +281,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/ujala9968/leetcode-sol/tree/master/0048-rotate-image) |
 | [0070-climbing-stairs](https://github.com/ujala9968/leetcode-sol/tree/master/0070-climbing-stairs) |
 | [0168-excel-sheet-column-title](https://github.com/ujala9968/leetcode-sol/tree/master/0168-excel-sheet-column-title) |
+| [0326-power-of-three](https://github.com/ujala9968/leetcode-sol/tree/master/0326-power-of-three) |
 | [0415-add-strings](https://github.com/ujala9968/leetcode-sol/tree/master/0415-add-strings) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/ujala9968/leetcode-sol/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3536-maximum-product-of-two-digits](https://github.com/ujala9968/leetcode-sol/tree/master/3536-maximum-product-of-two-digits) |
@@ -489,6 +490,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0143-reorder-list](https://github.com/ujala9968/leetcode-sol/tree/master/0143-reorder-list) |
+| [0326-power-of-three](https://github.com/ujala9968/leetcode-sol/tree/master/0326-power-of-three) |
 ## Backtracking
 |  |
 | ------- |
